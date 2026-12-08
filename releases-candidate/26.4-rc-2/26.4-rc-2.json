@@ -1,0 +1,13 @@
+{
+  "id": "26.4-rc-2",
+  "type": "snapshot",
+  "time": "2026-12-07T15:21:27+00:00",
+  "releaseTime": "2026-12-07T15:21:27+00:00",
+  "url": "https://piston-meta.mojang.com/v1/packages/87d8458e64734d435c7df2e368680fe6ee16d821/26.4-rc-2.json",
+  "assets": "36",
+  "asset_index": "https://piston-meta.mojang.com/v1/packages/cfd8fc68af4ec633025523be2214337b2c1aa96f/36.json",
+  "client": "https://piston-data.mojang.com/v1/objects/b32fd4b421d1f36554a94eb458b5a75a0bfee72c/client.jar",
+  "client_mappings": null,
+  "server": "https://piston-data.mojang.com/v1/objects/da315bf704ae877f94da7f535e7ce13fdc88fe05/server.jar",
+  "server_mappings": null
+}
