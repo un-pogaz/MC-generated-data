@@ -11,6 +11,7 @@ minecraft:blue_wool_slab
 minecraft:brick_slab
 minecraft:brown_concrete_slab
 minecraft:brown_wool_slab
+minecraft:calcite_slab
 minecraft:cherry_slab
 minecraft:chest
 minecraft:cinnabar_brick_slab
@@ -57,6 +58,7 @@ minecraft:orange_concrete_slab
 minecraft:orange_wool_slab
 minecraft:oxidized_copper_chest
 minecraft:oxidized_cut_copper_slab
+minecraft:packed_ice_brick_slab
 minecraft:pale_oak_slab
 minecraft:petrified_oak_slab
 minecraft:pink_concrete_slab
@@ -65,6 +67,8 @@ minecraft:piston_head
 minecraft:polished_andesite_slab
 minecraft:polished_blackstone_brick_slab
 minecraft:polished_blackstone_slab
+minecraft:polished_calcite_brick_slab
+minecraft:polished_calcite_slab
 minecraft:polished_cinnabar_slab
 minecraft:polished_deepslate_slab
 minecraft:polished_diorite_slab
@@ -88,6 +92,7 @@ minecraft:smooth_quartz_slab
 minecraft:smooth_red_sandstone_slab
 minecraft:smooth_sandstone_slab
 minecraft:smooth_stone_slab
+minecraft:snow_brick_slab
 minecraft:spruce_slab
 minecraft:stone_brick_slab
 minecraft:stone_slab

@@ -6,6 +6,7 @@ minecraft:block_entity_type
 minecraft:block_predicate_type
 minecraft:chunk_status
 minecraft:command_argument_type
+minecraft:command_suggestion_type
 minecraft:consume_effect_type
 minecraft:context_float_provider_type
 minecraft:context_int_provider_type
@@ -18,6 +19,7 @@ minecraft:debug_subscription
 minecraft:dialog_action_type
 minecraft:dialog_body_type
 minecraft:dialog_type
+minecraft:dispense_behavior_type
 minecraft:enchantment_effect_component_type
 minecraft:enchantment_entity_effect_type
 minecraft:enchantment_level_based_value_type
@@ -59,7 +61,7 @@ minecraft:recipe_display
 minecraft:recipe_serializer
 minecraft:recipe_type
 minecraft:rule_block_entity_modifier
-minecraft:rule_test
+minecraft:rule_test_type
 minecraft:sensor_type
 minecraft:slot_display
 minecraft:slot_source_type

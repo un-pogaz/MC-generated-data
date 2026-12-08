@@ -1,6 +1,6 @@
 {
   "minecraft:adventure/root": {
-    "icon": "minecraft:map",
+    "icon": "minecraft:buried_treasure_map",
     "title": "Adventure",
     "description": "Adventure, exploration and combat",
     "background": "minecraft:gui/advancements/backgrounds/adventure",
@@ -108,6 +108,12 @@
             "title": "Postmortal",
             "description": "Use a Totem of Undying to cheat death",
             "frame": "goal"
+          },
+          "minecraft:adventure/what_goes_around_comes_around": {
+            "icon": "minecraft:ice_ball",
+            "title": "What Goes Around Comes Around",
+            "description": "Kill a Frostbite using an Ice Ball",
+            "frame": "task"
           }
         }
       },
@@ -606,7 +612,7 @@
       },
       "minecraft:husbandry/uh_oh": {
         "icon": "minecraft:tnt",
-        "title": "Uh Oh",
+        "title": "Uh-Oh",
         "description": "Have a Sulfur Cube absorb a TNT block",
         "frame": "task"
       }
@@ -621,7 +627,7 @@
     "childs": {
       "minecraft:nether/distract_piglin": {
         "icon": "minecraft:gold_ingot",
-        "title": "Oh Shiny",
+        "title": "Oooh, Shiny!",
         "description": "Distract Piglins with gold",
         "frame": "task"
       },

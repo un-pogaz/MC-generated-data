@@ -141,6 +141,7 @@ minecraft:brick_slab
 minecraft:brick_stairs
 minecraft:brick_wall
 minecraft:bricks
+minecraft:brittle_ice
 minecraft:brown_candle
 minecraft:brown_carpet
 minecraft:brown_concrete
@@ -170,6 +171,10 @@ minecraft:bush
 minecraft:cactus
 minecraft:cactus_flower
 minecraft:calcite
+minecraft:calcite_pillar
+minecraft:calcite_slab
+minecraft:calcite_stairs
+minecraft:calcite_wall
 minecraft:calibrated_sculk_sensor
 minecraft:camel_husk_spawn_egg
 minecraft:camel_spawn_egg
@@ -206,11 +211,13 @@ minecraft:chiseled_cinnabar
 minecraft:chiseled_copper
 minecraft:chiseled_deepslate
 minecraft:chiseled_nether_bricks
+minecraft:chiseled_packed_ice
 minecraft:chiseled_polished_blackstone
 minecraft:chiseled_quartz_block
 minecraft:chiseled_red_sandstone
 minecraft:chiseled_resin_bricks
 minecraft:chiseled_sandstone
+minecraft:chiseled_soulshale
 minecraft:chiseled_stone_bricks
 minecraft:chiseled_sulfur
 minecraft:chiseled_tuff
@@ -468,6 +475,7 @@ minecraft:fox_spawn_egg
 minecraft:friend_pottery_sherd
 minecraft:frog_spawn_egg
 minecraft:frogspawn
+minecraft:frostbite_spawn_egg
 minecraft:furnace
 minecraft:ghast_spawn_egg
 minecraft:ghast_tear
@@ -550,6 +558,8 @@ minecraft:host_armor_trim_smithing_template
 minecraft:howl_pottery_sherd
 minecraft:husk_spawn_egg
 minecraft:ice
+minecraft:ice_crystal
+minecraft:icicle
 minecraft:infested_chiseled_stone_bricks
 minecraft:infested_cobblestone
 minecraft:infested_cracked_stone_bricks
@@ -786,6 +796,10 @@ minecraft:oxidized_cut_copper_slab
 minecraft:oxidized_cut_copper_stairs
 minecraft:oxidized_lightning_rod
 minecraft:packed_ice
+minecraft:packed_ice_brick_slab
+minecraft:packed_ice_brick_stairs
+minecraft:packed_ice_brick_wall
+minecraft:packed_ice_bricks
 minecraft:packed_mud
 minecraft:painting
 minecraft:pale_hanging_moss
@@ -859,6 +873,14 @@ minecraft:polished_blackstone_pressure_plate
 minecraft:polished_blackstone_slab
 minecraft:polished_blackstone_stairs
 minecraft:polished_blackstone_wall
+minecraft:polished_calcite
+minecraft:polished_calcite_brick_slab
+minecraft:polished_calcite_brick_stairs
+minecraft:polished_calcite_brick_wall
+minecraft:polished_calcite_bricks
+minecraft:polished_calcite_slab
+minecraft:polished_calcite_stairs
+minecraft:polished_calcite_wall
 minecraft:polished_cinnabar
 minecraft:polished_cinnabar_slab
 minecraft:polished_cinnabar_stairs
@@ -1061,6 +1083,10 @@ minecraft:snort_pottery_sherd
 minecraft:snout_armor_trim_smithing_template
 minecraft:snow
 minecraft:snow_block
+minecraft:snow_brick_slab
+minecraft:snow_brick_stairs
+minecraft:snow_brick_wall
+minecraft:snow_bricks
 minecraft:snow_golem_spawn_egg
 minecraft:snowy_village_map
 minecraft:soul_campfire

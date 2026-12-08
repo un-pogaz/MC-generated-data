@@ -19,6 +19,7 @@
     ],
     "minecraft:break_sound": "minecraft:entity.item.break",
     "minecraft:damage": 0,
+    "minecraft:dispense_behavior": "minecraft:equipment",
     "minecraft:enchantable": {
       "value": 12
     },
@@ -26,6 +27,7 @@
     "minecraft:equippable": {
       "asset_id": "minecraft:chainmail",
       "equip_sound": "minecraft:item.armor.equip_chain",
+      "shearing_sound": "minecraft:item.shears.snip",
       "slot": "feet"
     },
     "minecraft:interact_animation": {},

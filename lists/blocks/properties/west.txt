@@ -8,6 +8,7 @@ minecraft:blue_stained_glass_pane
 minecraft:brick_wall
 minecraft:brown_mushroom_block
 minecraft:brown_stained_glass_pane
+minecraft:calcite_wall
 minecraft:cherry_fence
 minecraft:chorus_plant
 minecraft:cinnabar_brick_wall
@@ -45,11 +46,14 @@ minecraft:nether_brick_wall
 minecraft:oak_fence
 minecraft:orange_stained_glass_pane
 minecraft:oxidized_copper_bars
+minecraft:packed_ice_brick_wall
 minecraft:pale_moss_carpet
 minecraft:pale_oak_fence
 minecraft:pink_stained_glass_pane
 minecraft:polished_blackstone_brick_wall
 minecraft:polished_blackstone_wall
+minecraft:polished_calcite_brick_wall
+minecraft:polished_calcite_wall
 minecraft:polished_cinnabar_wall
 minecraft:polished_deepslate_wall
 minecraft:polished_sulfur_wall
@@ -66,6 +70,7 @@ minecraft:resin_brick_wall
 minecraft:resin_clump
 minecraft:sandstone_wall
 minecraft:sculk_vein
+minecraft:snow_brick_wall
 minecraft:spruce_fence
 minecraft:stone_brick_wall
 minecraft:sulfur_brick_wall

@@ -1,6 +1,4 @@
 minecraft:empty
-minecraft:flowing_lava
-minecraft:flowing_water
 minecraft:lava
 minecraft:water
 #minecraft:axolotl_tries_to_find
@@ -12,4 +10,5 @@ minecraft:water
 #minecraft:supports_frogspawn
 #minecraft:supports_lily_pad
 #minecraft:supports_sugar_cane_adjacently
+#minecraft:swimmable
 #minecraft:water

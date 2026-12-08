@@ -39,6 +39,11 @@
     },
     {
       "count": 4,
+      "type": "minecraft:frostbite",
+      "weight": 25
+    },
+    {
+      "count": 4,
       "type": "minecraft:skeleton",
       "weight": 100
     },
@@ -51,6 +56,11 @@
       "count": 4,
       "type": "minecraft:spider",
       "weight": 100
+    },
+    {
+      "count": 4,
+      "type": "minecraft:stray",
+      "weight": 95
     },
     {
       "count": 1,

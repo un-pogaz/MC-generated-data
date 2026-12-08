@@ -8,8 +8,10 @@
         {
           "type": "minecraft:teleport_randomly"
         }
-      ]
+      ],
+      "sound": "minecraft:entity.generic.eat"
     },
+    "minecraft:dispense_behavior": "minecraft:default",
     "minecraft:enchantments": {},
     "minecraft:food": {
       "can_always_eat": true,

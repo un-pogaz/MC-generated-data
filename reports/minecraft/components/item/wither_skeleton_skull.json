@@ -14,8 +14,11 @@
       }
     ],
     "minecraft:break_sound": "minecraft:entity.item.break",
+    "minecraft:dispense_behavior": "minecraft:wither_skeleton_skull",
     "minecraft:enchantments": {},
     "minecraft:equippable": {
+      "equip_sound": "minecraft:item.armor.equip_generic",
+      "shearing_sound": "minecraft:item.shears.snip",
       "slot": "head",
       "swappable": false
     },

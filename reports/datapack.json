@@ -54,6 +54,11 @@
       "stable": true,
       "tags": true
     },
+    "minecraft:block_sound_set": {
+      "elements": true,
+      "stable": false,
+      "tags": true
+    },
     "minecraft:block_transformer": {
       "elements": true,
       "stable": false,
@@ -90,6 +95,11 @@
       "tags": true
     },
     "minecraft:command_argument_type": {
+      "elements": false,
+      "stable": true,
+      "tags": true
+    },
+    "minecraft:command_suggestion_type": {
       "elements": false,
       "stable": true,
       "tags": true
@@ -197,6 +207,16 @@
     "minecraft:dimension_type": {
       "elements": true,
       "stable": false,
+      "tags": true
+    },
+    "minecraft:dispense_behavior": {
+      "elements": true,
+      "stable": false,
+      "tags": true
+    },
+    "minecraft:dispense_behavior_type": {
+      "elements": false,
+      "stable": true,
       "tags": true
     },
     "minecraft:enchantment": {
@@ -464,7 +484,7 @@
       "stable": true,
       "tags": true
     },
-    "minecraft:rule_test": {
+    "minecraft:rule_test_type": {
       "elements": false,
       "stable": true,
       "tags": true

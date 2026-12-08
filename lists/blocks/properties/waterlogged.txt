@@ -68,6 +68,9 @@ minecraft:brown_wool_stairs
 minecraft:bubble_coral
 minecraft:bubble_coral_fan
 minecraft:bubble_coral_wall_fan
+minecraft:calcite_slab
+minecraft:calcite_stairs
+minecraft:calcite_wall
 minecraft:calibrated_sculk_sensor
 minecraft:campfire
 minecraft:candle
@@ -200,6 +203,8 @@ minecraft:heavy_core
 minecraft:horn_coral
 minecraft:horn_coral_fan
 minecraft:horn_coral_wall_fan
+minecraft:ice_crystal
+minecraft:icicle
 minecraft:iron_bars
 minecraft:iron_chain
 minecraft:iron_trapdoor
@@ -295,6 +300,9 @@ minecraft:oxidized_copper_trapdoor
 minecraft:oxidized_cut_copper_slab
 minecraft:oxidized_cut_copper_stairs
 minecraft:oxidized_lightning_rod
+minecraft:packed_ice_brick_slab
+minecraft:packed_ice_brick_stairs
+minecraft:packed_ice_brick_wall
 minecraft:pale_oak_fence
 minecraft:pale_oak_hanging_sign
 minecraft:pale_oak_leaves
@@ -321,6 +329,12 @@ minecraft:polished_blackstone_brick_wall
 minecraft:polished_blackstone_slab
 minecraft:polished_blackstone_stairs
 minecraft:polished_blackstone_wall
+minecraft:polished_calcite_brick_slab
+minecraft:polished_calcite_brick_stairs
+minecraft:polished_calcite_brick_wall
+minecraft:polished_calcite_slab
+minecraft:polished_calcite_stairs
+minecraft:polished_calcite_wall
 minecraft:polished_cinnabar_slab
 minecraft:polished_cinnabar_stairs
 minecraft:polished_cinnabar_wall
@@ -397,6 +411,9 @@ minecraft:smooth_red_sandstone_stairs
 minecraft:smooth_sandstone_slab
 minecraft:smooth_sandstone_stairs
 minecraft:smooth_stone_slab
+minecraft:snow_brick_slab
+minecraft:snow_brick_stairs
+minecraft:snow_brick_wall
 minecraft:soul_campfire
 minecraft:soul_lantern
 minecraft:spruce_fence
