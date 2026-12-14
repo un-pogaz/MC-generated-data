@@ -1,9 +1,16 @@
 {
   "latest": {
     "release": "26.4",
-    "snapshot": "26.4.1-rc-1"
+    "snapshot": "26.4.1-rc-2"
   },
   "versions": [
+    {
+      "id": "26.4.1-rc-2",
+      "type": "snapshot",
+      "url": "https://piston-meta.mojang.com/v1/packages/7eb0d1e0d71fcab1c085fabed97520ba7c19c6d2/26.4.1-rc-2.json",
+      "time": "2026-12-14T14:18:36+00:00",
+      "releaseTime": "2026-12-14T14:09:59+00:00"
+    },
     {
       "id": "26.4.1-rc-1",
       "type": "snapshot",
@@ -6791,6 +6798,7 @@
   "pack_format": {
     "data": {
       "129.0": [
+        "26.4.1-rc-2",
         "26.4.1-rc-1",
         "26.4",
         "26.4-rc-2",
@@ -7679,6 +7687,7 @@
     },
     "resource": {
       "104.0": [
+        "26.4.1-rc-2",
         "26.4.1-rc-1",
         "26.4",
         "26.4-rc-2",
@@ -8777,6 +8786,7 @@
         "26.4-pre-1"
       ],
       "releases-candidate": [
+        "26.4.1-rc-2",
         "26.4.1-rc-1",
         "26.4-rc-2",
         "26.4-rc-1"
@@ -10022,6 +10032,7 @@
     ]
   },
   "versions_history": [
+    "26.4.1-rc-2",
     "26.4.1-rc-1",
     "26.4",
     "26.4-rc-2",
