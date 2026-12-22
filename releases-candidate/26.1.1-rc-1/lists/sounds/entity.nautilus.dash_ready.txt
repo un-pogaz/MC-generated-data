@@ -1,3 +1,0 @@
-minecraft:mob/nautilus/dash_ready1
-minecraft:mob/nautilus/dash_ready2
-minecraft:mob/nautilus/dash_ready3

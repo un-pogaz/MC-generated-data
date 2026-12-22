@@ -1,3 +1,0 @@
-minecraft:comparator
-minecraft:structure_block
-minecraft:test_block

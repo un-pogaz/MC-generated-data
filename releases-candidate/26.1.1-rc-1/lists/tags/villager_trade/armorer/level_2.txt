@@ -1,3 +1,0 @@
-#minecraft:common_smith/level_2
-minecraft:armorer/2/emerald_chainmail_boots
-minecraft:armorer/2/emerald_chainmail_leggings

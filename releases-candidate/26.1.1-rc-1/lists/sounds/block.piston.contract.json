@@ -1,9 +1,0 @@
-{
-  "sounds": [
-    {
-      "attenuation_distance": 8,
-      "name": "tile/piston/in"
-    }
-  ],
-  "subtitle": "subtitles.block.piston.move"
-}

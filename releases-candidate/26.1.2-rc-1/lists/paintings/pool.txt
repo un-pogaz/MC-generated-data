@@ -1,4 +1,0 @@
-texture: minecraft:pool
-name: The Pool
-author: Kristoffer Zetterstrand
-size: 2x1

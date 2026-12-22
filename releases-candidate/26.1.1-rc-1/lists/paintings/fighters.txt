@@ -1,4 +1,0 @@
-texture: minecraft:fighters
-name: Fighters
-author: Kristoffer Zetterstrand
-size: 4x2

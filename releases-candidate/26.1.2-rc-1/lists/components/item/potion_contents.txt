@@ -1,4 +1,0 @@
-minecraft:lingering_potion  = {}
-minecraft:potion  = {}
-minecraft:splash_potion  = {}
-minecraft:tipped_arrow  = {}

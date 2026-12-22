@@ -1,4 +1,0 @@
-texture: minecraft:unpacked
-name: Unpacked
-author: Sarah Boeving
-size: 4x4

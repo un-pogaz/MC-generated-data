@@ -1,1 +1,0 @@
-minecraft:debug_stick  = {}

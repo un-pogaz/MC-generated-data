@@ -1,4 +1,0 @@
-#minecraft:dirt
-#minecraft:mud
-#minecraft:moss_blocks
-minecraft:podzol

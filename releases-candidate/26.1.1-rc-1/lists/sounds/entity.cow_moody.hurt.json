@@ -1,9 +1,0 @@
-{
-  "sounds": [
-    "mob/cow/moody/hit1",
-    "mob/cow/moody/hit2",
-    "mob/cow/moody/hit3",
-    "mob/cow/moody/hit4"
-  ],
-  "subtitle": "subtitles.entity.cow.hurt"
-}

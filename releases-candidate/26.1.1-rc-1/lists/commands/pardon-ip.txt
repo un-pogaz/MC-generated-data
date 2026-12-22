@@ -1,2 +1,0 @@
-((permissions: admins))
-pardon-ip <target brigadier:string[type="word"]>

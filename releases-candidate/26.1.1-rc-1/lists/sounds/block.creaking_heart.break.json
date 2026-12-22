@@ -1,9 +1,0 @@
-{
-  "sounds": [
-    {
-      "name": "block/creaking_heart/break/creaking_heart_break",
-      "volume": 0.5
-    }
-  ],
-  "subtitle": "subtitles.block.generic.break"
-}

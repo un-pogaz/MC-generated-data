@@ -1,5 +1,0 @@
-wants: emerald x5
-gives: mangrove_propagule
-xp: 1
-max use: 8
-reputation discount: 0.05

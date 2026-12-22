@@ -1,4 +1,0 @@
-texture: minecraft:aztec
-name: de_aztec
-author: Kristoffer Zetterstrand
-size: 1x1

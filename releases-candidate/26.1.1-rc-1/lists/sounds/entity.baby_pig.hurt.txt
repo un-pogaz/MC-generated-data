@@ -1,3 +1,0 @@
-minecraft:mob/pig/baby_pig/hit1
-minecraft:mob/pig/baby_pig/hit2
-minecraft:mob/pig/baby_pig/hit3

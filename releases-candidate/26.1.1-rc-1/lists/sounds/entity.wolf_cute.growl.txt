@@ -1,3 +1,0 @@
-minecraft:mob/wolf/cute/growl1
-minecraft:mob/wolf/cute/growl2
-minecraft:mob/wolf/cute/growl3

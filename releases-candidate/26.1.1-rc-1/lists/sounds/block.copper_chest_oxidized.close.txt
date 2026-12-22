@@ -1,3 +1,0 @@
-minecraft:block/copper_chest/copper_chest_oxidized_close1
-minecraft:block/copper_chest/copper_chest_oxidized_close2
-minecraft:block/copper_chest/copper_chest_oxidized_close3

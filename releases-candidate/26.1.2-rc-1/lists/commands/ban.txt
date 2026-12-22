@@ -1,3 +1,0 @@
-((permissions: admins))
-ban <targets minecraft:game_profile>
-ban <targets minecraft:game_profile> <reason minecraft:message>

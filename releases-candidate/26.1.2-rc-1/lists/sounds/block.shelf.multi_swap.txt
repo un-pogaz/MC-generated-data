@@ -1,3 +1,0 @@
-minecraft:block/shelf/multi_swap1
-minecraft:block/shelf/multi_swap2
-minecraft:block/shelf/multi_swap3

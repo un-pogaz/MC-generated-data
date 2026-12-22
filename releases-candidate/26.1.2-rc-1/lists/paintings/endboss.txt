@@ -1,4 +1,0 @@
-texture: minecraft:endboss
-name: Endboss
-author: Kristoffer Zetterstrand
-size: 3x3

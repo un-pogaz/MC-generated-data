@@ -1,4 +1,0 @@
-texture: minecraft:wind
-name: Wind
-author: Mojang
-size: 2x2

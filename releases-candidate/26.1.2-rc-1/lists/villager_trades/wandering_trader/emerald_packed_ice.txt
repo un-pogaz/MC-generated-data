@@ -1,5 +1,0 @@
-wants: emerald
-gives: packed_ice
-xp: 1
-max use: 6
-reputation discount: 0.05

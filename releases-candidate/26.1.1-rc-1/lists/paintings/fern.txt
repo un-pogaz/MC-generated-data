@@ -1,4 +1,0 @@
-texture: minecraft:fern
-name: Fern
-author: Kristoffer Zetterstrand
-size: 3x3

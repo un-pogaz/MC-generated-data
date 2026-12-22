@@ -1,2 +1,0 @@
-((permissions: players))
-me <action minecraft:message>

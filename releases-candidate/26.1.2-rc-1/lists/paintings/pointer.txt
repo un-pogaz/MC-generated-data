@@ -1,4 +1,0 @@
-texture: minecraft:pointer
-name: Pointer
-author: Kristoffer Zetterstrand
-size: 4x4

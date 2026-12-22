@@ -1,8 +1,0 @@
-#minecraft:meat
-minecraft:cod
-minecraft:cooked_cod
-minecraft:salmon
-minecraft:cooked_salmon
-minecraft:tropical_fish
-minecraft:pufferfish
-minecraft:rabbit_stew

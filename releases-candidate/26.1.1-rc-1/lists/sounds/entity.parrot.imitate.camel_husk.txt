@@ -1,1 +1,0 @@
-minecraft:entity.camel_husk.ambient

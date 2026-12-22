@@ -1,4 +1,0 @@
-texture: minecraft:donkey_kong
-name: Kong
-author: Kristoffer Zetterstrand
-size: 4x3

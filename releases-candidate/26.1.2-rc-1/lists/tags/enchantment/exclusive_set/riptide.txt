@@ -1,2 +1,0 @@
-minecraft:loyalty
-minecraft:channeling

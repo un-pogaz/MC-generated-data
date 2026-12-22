@@ -1,4 +1,0 @@
-texture: minecraft:alban
-name: Albanian
-author: Kristoffer Zetterstrand
-size: 1x1

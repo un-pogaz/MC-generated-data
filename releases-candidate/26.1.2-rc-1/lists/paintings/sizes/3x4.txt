@@ -1,2 +1,0 @@
-minecraft:backyard
-minecraft:pond
