@@ -1,9 +1,44 @@
 {
   "latest": {
-    "release": "26.4",
-    "snapshot": "26.4"
+    "release": "26.4.1",
+    "snapshot": "26.4.1"
   },
   "versions": [
+    {
+      "id": "26.4.1",
+      "type": "release",
+      "url": "https://piston-meta.mojang.com/v1/packages/2e78ccd27d8b41f8450ba452a9d47689ee544578/26.4.1.json",
+      "time": "2026-12-17T14:42:22+00:00",
+      "releaseTime": "2026-12-17T14:36:40+00:00"
+    },
+    {
+      "id": "26.4.1-rc-4",
+      "type": "snapshot",
+      "url": "https://piston-meta.mojang.com/v1/packages/86f5f8d5fe17f4d60af704a6891d286b48623278/26.4.1-rc-4.json",
+      "time": "2026-12-16T13:19:46+00:00",
+      "releaseTime": "2026-12-16T13:12:00+00:00"
+    },
+    {
+      "id": "26.4.1-rc-3",
+      "type": "snapshot",
+      "url": "https://piston-meta.mojang.com/v1/packages/9062f2de19c4cce339dd59fbe7733fd42affe28b/26.4.1-rc-3.json",
+      "time": "2026-12-15T14:25:02+00:00",
+      "releaseTime": "2026-12-15T14:17:22+00:00"
+    },
+    {
+      "id": "26.4.1-rc-2",
+      "type": "snapshot",
+      "url": "https://piston-meta.mojang.com/v1/packages/7eb0d1e0d71fcab1c085fabed97520ba7c19c6d2/26.4.1-rc-2.json",
+      "time": "2026-12-14T14:18:36+00:00",
+      "releaseTime": "2026-12-14T14:09:59+00:00"
+    },
+    {
+      "id": "26.4.1-rc-1",
+      "type": "snapshot",
+      "url": "https://piston-meta.mojang.com/v1/packages/0199d159e77f2117eca92d91d901a339599b61fe/26.4.1-rc-1.json",
+      "time": "2026-12-10T10:18:13+00:00",
+      "releaseTime": "2026-12-10T10:08:56+00:00"
+    },
     {
       "id": "26.4",
       "type": "release",
@@ -6904,11 +6939,7 @@
         "26.2-snapshot-1"
       ],
       "101.1": [
-        "26.1.2",
-        "26.1.2-rc-1",
         "26w14a",
-        "26.1.1",
-        "26.1.1-rc-1",
         "26.1",
         "26.1-rc-3",
         "26.1-rc-2",
@@ -7771,11 +7802,7 @@
         "26.2-snapshot-1"
       ],
       "84.0": [
-        "26.1.2",
-        "26.1.2-rc-1",
         "26w14a",
-        "26.1.1",
-        "26.1.1-rc-1",
         "26.1",
         "26.1-rc-3",
         "26.1-rc-2",
@@ -8849,15 +8876,11 @@
         "26.1-pre-1"
       ],
       "releases-candidate": [
-        "26.1.2-rc-1",
-        "26.1.1-rc-1",
         "26.1-rc-3",
         "26.1-rc-2",
         "26.1-rc-1"
       ],
       "releases": [
-        "26.1.2",
-        "26.1.1",
         "26.1"
       ]
     },
@@ -10012,6 +10035,11 @@
     ]
   },
   "versions_history": [
+    "26.4.1",
+    "26.4.1-rc-4",
+    "26.4.1-rc-3",
+    "26.4.1-rc-2",
+    "26.4.1-rc-1",
     "26.4",
     "26.4-rc-2",
     "26.4-rc-1",
