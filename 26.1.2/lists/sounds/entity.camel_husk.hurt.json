@@ -1,9 +1,0 @@
-{
-  "sounds": [
-    "mob/camel_husk/hurt1",
-    "mob/camel_husk/hurt2",
-    "mob/camel_husk/hurt3",
-    "mob/camel_husk/hurt4"
-  ],
-  "subtitle": "subtitles.entity.camel_husk.hurt"
-}

@@ -1,2 +1,0 @@
-((permissions: players))
-tm >>redirect{teammsg}

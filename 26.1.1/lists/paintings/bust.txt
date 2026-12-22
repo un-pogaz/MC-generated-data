@@ -1,4 +1,0 @@
-texture: minecraft:bust
-name: Bust
-author: Kristoffer Zetterstrand
-size: 2x2

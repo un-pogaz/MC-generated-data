@@ -1,4 +1,0 @@
-#minecraft:villager_plantable_seeds
-minecraft:bread
-minecraft:wheat
-minecraft:beetroot

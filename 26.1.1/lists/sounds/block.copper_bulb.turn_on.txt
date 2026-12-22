@@ -1,1 +1,0 @@
-minecraft:block/copper_bulb/toggle

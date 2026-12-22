@@ -1,3 +1,0 @@
-((permissions: owners))
-jfr start
-jfr stop

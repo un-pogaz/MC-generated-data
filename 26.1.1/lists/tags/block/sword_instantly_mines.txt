@@ -1,2 +1,0 @@
-minecraft:bamboo
-minecraft:bamboo_sapling

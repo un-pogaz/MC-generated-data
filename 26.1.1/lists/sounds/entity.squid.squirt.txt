@@ -1,3 +1,0 @@
-minecraft:mob/squid/squirt1
-minecraft:mob/squid/squirt2
-minecraft:mob/squid/squirt3

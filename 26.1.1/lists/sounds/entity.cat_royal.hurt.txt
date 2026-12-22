@@ -1,3 +1,0 @@
-minecraft:mob/cat/royal/hurt1
-minecraft:mob/cat/royal/hurt2
-minecraft:mob/cat/royal/hurt3

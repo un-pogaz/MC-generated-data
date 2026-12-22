@@ -1,3 +1,0 @@
-minecraft:advancement
-minecraft:recipe
-minecraft:structure

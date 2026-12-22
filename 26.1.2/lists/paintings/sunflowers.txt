@@ -1,4 +1,0 @@
-texture: minecraft:sunflowers
-name: Sunflowers
-author: Kristoffer Zetterstrand
-size: 3x3

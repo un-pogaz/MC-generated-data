@@ -1,4 +1,0 @@
-texture: minecraft:plant
-name: Paradisträd
-author: Kristoffer Zetterstrand
-size: 1x1

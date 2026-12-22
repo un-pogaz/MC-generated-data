@@ -1,2 +1,0 @@
-minecraft:11
-minecraft:creator_music_box

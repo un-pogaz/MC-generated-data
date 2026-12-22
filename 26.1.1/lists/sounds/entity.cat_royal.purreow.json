@@ -1,8 +1,0 @@
-{
-  "sounds": [
-    "mob/cat/royal/ambient1",
-    "mob/cat/royal/ambient4",
-    "mob/cat/royal/ambient5"
-  ],
-  "subtitle": "subtitles.entity.cat.ambient"
-}

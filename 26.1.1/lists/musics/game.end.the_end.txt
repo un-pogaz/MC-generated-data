@@ -1,5 +1,0 @@
-assets: minecraft:music/game/end/the_end
-title: The End
-author: C418
-length: 15m 5s
-sound_event: minecraft:music.end

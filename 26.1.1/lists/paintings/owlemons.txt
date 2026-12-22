@@ -1,4 +1,0 @@
-texture: minecraft:owlemons
-name: Owlemons
-author: Kristoffer Zetterstrand
-size: 3x3

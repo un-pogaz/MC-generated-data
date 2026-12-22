@@ -1,4 +1,0 @@
-sound_event: minecraft:music_disc.chirp
-title: chirp
-author: C418
-length: 3m 5s

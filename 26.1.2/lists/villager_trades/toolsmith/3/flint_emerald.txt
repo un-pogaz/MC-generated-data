@@ -1,5 +1,0 @@
-wants: flint x30
-gives: emerald
-xp: 20
-max use: 12
-reputation discount: 0.05

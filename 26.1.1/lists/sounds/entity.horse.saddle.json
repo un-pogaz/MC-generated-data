@@ -1,9 +1,0 @@
-{
-  "sounds": [
-    {
-      "name": "mob/horse/leather",
-      "volume": 0.5
-    }
-  ],
-  "subtitle": "subtitles.entity.horse.saddle"
-}

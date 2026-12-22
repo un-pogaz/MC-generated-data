@@ -1,2 +1,0 @@
-minecraft:farmer/5/emerald_golden_carrot
-minecraft:farmer/5/emerald_glistening_melon_slice

@@ -1,6 +1,0 @@
-minecraft:cookie_request
-minecraft:custom_query
-minecraft:hello
-minecraft:login_compression
-minecraft:login_disconnect
-minecraft:login_finished

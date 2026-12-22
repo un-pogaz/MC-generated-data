@@ -1,2 +1,0 @@
-minecraft:wheat
-minecraft:hay_block

@@ -1,1 +1,0 @@
-minecraft:goat_horn  = minecraft:ponder_goat_horn

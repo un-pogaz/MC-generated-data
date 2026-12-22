@@ -1,5 +1,0 @@
-minecraft:changing
-minecraft:fighters
-minecraft:finding
-minecraft:lowmist
-minecraft:passage

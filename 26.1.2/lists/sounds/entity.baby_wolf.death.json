@@ -1,9 +1,0 @@
-{
-  "sounds": [
-    {
-      "name": "mob/wolf/baby/death",
-      "pitch": 0.75
-    }
-  ],
-  "subtitle": "subtitles.entity.baby_wolf.death"
-}

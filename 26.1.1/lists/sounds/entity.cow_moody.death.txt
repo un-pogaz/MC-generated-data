@@ -1,2 +1,0 @@
-minecraft:mob/cow/moody/death1
-minecraft:mob/cow/moody/death2

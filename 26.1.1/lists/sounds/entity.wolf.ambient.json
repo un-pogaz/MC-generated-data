@@ -1,8 +1,0 @@
-{
-  "sounds": [
-    "mob/wolf/classic/bark1",
-    "mob/wolf/classic/bark2",
-    "mob/wolf/classic/bark3"
-  ],
-  "subtitle": "subtitles.entity.wolf.bark"
-}

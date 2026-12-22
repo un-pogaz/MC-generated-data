@@ -1,9 +1,0 @@
-{
-  "sounds": [
-    "mob/coppergolem/weathered/hurt1",
-    "mob/coppergolem/weathered/hurt2",
-    "mob/coppergolem/weathered/hurt3",
-    "mob/coppergolem/weathered/hurt4"
-  ],
-  "subtitle": "subtitles.entity.copper_golem.hurt"
-}

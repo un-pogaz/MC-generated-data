@@ -1,2 +1,0 @@
-minecraft:pigstep
-minecraft:precipice

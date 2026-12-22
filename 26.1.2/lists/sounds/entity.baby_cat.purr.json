@@ -1,9 +1,0 @@
-{
-  "sounds": [
-    {
-      "name": "entity.cat.purr",
-      "type": "event"
-    }
-  ],
-  "subtitle": "subtitles.entity.baby_cat.purr"
-}

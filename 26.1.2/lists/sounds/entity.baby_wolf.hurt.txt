@@ -1,3 +1,0 @@
-minecraft:mob/wolf/baby/hurt1
-minecraft:mob/wolf/baby/hurt2
-minecraft:mob/wolf/baby/hurt3

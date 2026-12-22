@@ -1,3 +1,0 @@
-minecraft:block/eyeblossom/eyeblossom_close1
-minecraft:block/eyeblossom/eyeblossom_close2
-minecraft:block/eyeblossom/eyeblossom_close3

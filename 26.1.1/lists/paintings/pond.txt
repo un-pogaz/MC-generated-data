@@ -1,4 +1,0 @@
-texture: minecraft:pond
-name: Pond
-author: Kristoffer Zetterstrand
-size: 3x4
